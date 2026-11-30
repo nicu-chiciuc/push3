@@ -3,9 +3,7 @@
 # own on workers.dev; closing the pull request destroys that stage. This workflow never destroys
 # `prod`.
 #
-# The state of every stage is on the branch `alchemy-state-store` of this repository
-# (@samebase/alchemy-kit/github-state): `contents: write` lets a run write it with its own token, and
-# the secret ALCHEMY_GITHUB_STATE_KEY seals each secret in the state. The Worker needs
+# The state of every stage is in the Cloudflare account's state store. A run needs
 # CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID. Only the Alchemy steps get the secrets; install and
 # build do not.
 name: Alchemy
@@ -74,7 +72,6 @@ jobs:
         env:
           ADOPT: ${{ inputs.adopt && '--adopt' || '' }}
           GITHUB_TOKEN: ${{ github.token }}
-          ALCHEMY_GITHUB_STATE_KEY: ${{ secrets.ALCHEMY_GITHUB_STATE_KEY }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
@@ -103,6 +100,5 @@ jobs:
         env:
           NUMBER: ${{ github.event.pull_request.number }}
           GITHUB_TOKEN: ${{ github.token }}
-          ALCHEMY_GITHUB_STATE_KEY: ${{ secrets.ALCHEMY_GITHUB_STATE_KEY }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
