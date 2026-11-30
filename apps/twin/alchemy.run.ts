@@ -10,12 +10,9 @@
 //
 // The stack name is the repository's first name (it is now nicu-chiciuc/push3). It is a literal,
 // unchanged since the stack moved into apps/twin and since the rename, so the state still finds the
-// deployed Worker; so is the Worker's name. The state is on the branch
-// `alchemy-state-store` of this repository (@samebase/alchemy-kit/github-state): the run writes it
-// with GITHUB_TOKEN and seals each secret with ALCHEMY_GITHUB_STATE_KEY. The Worker needs
-// CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+// deployed Worker; so is the Worker's name. The state is in the Cloudflare account's state store
+// (`alchemy-state-store`). A run needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
 import * as Cloudflare from "@alchemy.run/cloudflare";
-import * as GitHubState from "@samebase/alchemy-kit/github-state";
 import { withRunRecord } from "@samebase/alchemy-kit/run-record";
 import * as Alchemy from "alchemy";
 import * as Effect from "effect/Effect";
@@ -24,7 +21,7 @@ export default Alchemy.Stack(
   "nicu-chiciuc/push3-twin",
   {
     providers: Cloudflare.providers(),
-    state: withRunRecord(GitHubState.state()),
+    state: withRunRecord(Cloudflare.state()),
   },
   Effect.gen(function* () {
     const { stage } = yield* Alchemy.Stack;

@@ -50,8 +50,8 @@ Production: [push.tsx.md](https://push.tsx.md). One Alchemy stack, deployed from
 - `apps/twin/alchemy.run.ts` is the one Alchemy stack. It holds one Cloudflare Worker that serves `apps/twin/dist` as static assets.
 - `.github/workflows/alchemy.yml` installs, builds with `pnpm typecheck && pnpm build` (no secrets), then runs `alchemy deploy` in `apps/twin`.
 - Stages: `prod` deploys on each push to `main` and serves `push.tsx.md`. `pr-<number>` deploys on each pull request to its own `workers.dev` URL and is destroyed when the pull request closes.
-- State lives on the branch `alchemy-state-store` of this repository ([`@samebase/alchemy-kit/github-state`](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#github-state-store)). The run writes it with its own `GITHUB_TOKEN`; no Convex token is needed.
-- The repository needs three secrets: `ALCHEMY_GITHUB_STATE_KEY` (seals secrets in the state), `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. The API token is account-owned, named "push3-twin GitHub Actions (Alchemy deploy)", with Workers Scripts Write on the account plus Zone Read, Workers Routes Write and DNS Write on `tsx.md` only.
+- State lives in the Cloudflare account's state store.
+- The repository needs two secrets: `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. The API token is account-owned, named "nicu-chiciuc/push3 CI state", with Workers Scripts Write, Account Settings Read and Secrets Store Write on the account plus Zone Read, Workers Routes Write and DNS Write on `tsx.md` only.
 
 ## Stack, and where each piece fits
 
