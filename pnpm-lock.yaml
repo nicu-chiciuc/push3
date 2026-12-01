@@ -244,8 +244,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/node
       '@samebase/alchemy-kit':
-        specifier: ^0.7.0
-        version: 0.7.0(alchemy@2.0.0-beta.87(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.3.1))(effect@4.1.4)(vite@8.3.8(@types/node@26.6.6)(yaml@2.9.1))(ws@8.23.0))(effect@4.1.4)
+        specifier: ^0.9.0
+        version: 0.9.0(alchemy@2.0.0-beta.87(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.3.1))(effect@4.1.4)(vite@8.3.8(@types/node@26.6.6)(yaml@2.9.1))(ws@8.23.0))(effect@4.1.4)
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.6
@@ -1071,9 +1071,10 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@samebase/alchemy-kit@0.7.0':
-    resolution: {integrity: sha512-8PIU7GUDlfvdgeSs0gVd0043qzLDrt/4HAE6hODlNZGDB5kznMYem8mG5O3l+o042D2pGOARr5GHklzsj5W8yA==}
+  '@samebase/alchemy-kit@0.9.0':
+    resolution: {integrity: sha512-u0t/GNgObqcJVgD8q6nY11rrrrrMFzCwl5lZkOPi2wCN+SjVoT31pQqBwLp6+VPbPP9lW65d0TwCdz2g6fvsCw==}
     engines: {node: '>=22'}
+    hasBin: true
     peerDependencies:
       alchemy: 2.0.0-beta.87
       effect: ^4.1.4
@@ -2334,7 +2335,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@samebase/alchemy-kit@0.7.0(alchemy@2.0.0-beta.87(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.3.1))(effect@4.1.4)(vite@8.3.8(@types/node@26.6.6)(yaml@2.9.1))(ws@8.23.0))(effect@4.1.4)':
+  '@samebase/alchemy-kit@0.9.0(alchemy@2.0.0-beta.87(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.3.1))(effect@4.1.4)(vite@8.3.8(@types/node@26.6.6)(yaml@2.9.1))(ws@8.23.0))(effect@4.1.4)':
     dependencies:
       alchemy: 2.0.0-beta.87(@effect/platform-node@4.1.4(effect@4.1.4)(redis@6.3.1))(effect@4.1.4)(vite@8.3.8(@types/node@26.6.6)(yaml@2.9.1))(ws@8.23.0)
       effect: 4.1.4
