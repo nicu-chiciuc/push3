@@ -8,6 +8,37 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   # Our own releases, which may be installed as soon as they are published.
   - "@samebase/*"
+  # Alchemy 2.0.0-beta.88, published 2026-12-03 01:45 to 01:54 UTC: the account's state store
+  # needs it. Remove after 2026-12-10 01:54 UTC.
+  - "alchemy@2.0.0-beta.88"
+  - "@alchemy.run/acme@2.0.0-beta.88"
+  - "@alchemy.run/cloudflare@2.0.0-beta.88"
+  - "@alchemy.run/cloudflare-runtime@2.0.0-beta.88"
+  - "@alchemy.run/docker@2.0.0-beta.88"
+  - "@alchemy.run/node-utils@2.0.0-beta.88"
+  - "@alchemy.run/sql@2.0.0-beta.88"
+  # What Alchemy 2.0.0-beta.88 pins, published 2026-12-03 00:35 to 00:44 UTC. Remove after
+  # 2026-12-10 00:44 UTC.
+  - "@distilled.cloud/acme@1.0.0-rc.23"
+  - "@distilled.cloud/aws@1.0.0-rc.23"
+  - "@distilled.cloud/aws4signer@1.0.0-rc.23"
+  - "@distilled.cloud/cloudflare@1.0.0-rc.23"
+  - "@distilled.cloud/core@1.0.0-rc.23"
+  - "@distilled.cloud/iceberg@1.0.0-rc.23"
+  - "@distilled.cloud/s3@1.0.0-rc.23"
+  # Effect 4.2.0, published 2026-12-02 04:15 to 04:38 UTC: Alchemy 2.0.0-beta.88 needs it. Remove
+  # after 2026-12-09 04:38 UTC.
+  - "effect@4.2.0"
+  - "@effect/platform-node@4.2.0"
+  - "@effect/platform-node-shared@4.2.0"
+  - "@effect/sql-d1@4.2.0"
+  # What Effect 4.2.0 needs at least, published 2026-11-27 18:19 and 21:36 UTC. Remove after
+  # 2026-12-04 21:36 UTC.
+  - "undici@8.14.0"
+  - "ws@8.23.1"
+  # A peer of @alchemy.run/cloudflare 2.0.0-beta.88 (types only), published 2026-11-28 01:07 UTC.
+  # Remove after 2026-12-05 01:07 UTC.
+  - "@cloudflare/workers-types@5.20261128.1"
 
 # Install scripts: the bridge's native modules (node-usb, RtMidi) need theirs; workerd (from
 # Alchemy, for local Worker runs) does not, since this site deploys static assets only.

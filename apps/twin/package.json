@@ -17,7 +17,7 @@
     "@push3/chimera": "workspace:*",
     "@push3/protocol": "workspace:*",
     "@push3/web": "workspace:*",
-    "effect": "^4.1.4",
+    "effect": "^4.2.0",
     "mediabunny": "1.66.0",
     "sidebars-solid": "workspace:*",
     "signalsmith-stretch": "1.3.2",
@@ -25,12 +25,12 @@
     "three": "^0.170.0"
   },
   "devDependencies": {
-    "@alchemy.run/cloudflare": "^2.0.0-beta.87",
+    "@alchemy.run/cloudflare": "^2.0.0-beta.88",
     "@push3/node": "workspace:*",
-    "@samebase/alchemy-kit": "^0.9.1",
+    "@samebase/alchemy-kit": "^0.12.0",
     "@types/node": "^26.6.6",
     "@types/three": "^0.170.0",
-    "alchemy": "^2.0.0-beta.87",
+    "alchemy": "^2.0.0-beta.88",
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
     "vite-plugin-solid": "^2.11.16"
