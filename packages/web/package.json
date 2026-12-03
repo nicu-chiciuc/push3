@@ -15,7 +15,7 @@
   "dependencies": {
     "@push3/protocol": "workspace:*",
     "@types/w3c-web-usb": "^1.0.14",
-    "effect": "^4.1.4"
+    "effect": "^4.2.0"
   },
   "devDependencies": {
     "typescript": "^7.0.2"

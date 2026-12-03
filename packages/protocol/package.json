@@ -14,13 +14,13 @@
     "typecheck": "tsc -p ."
   },
   "peerDependencies": {
-    "effect": "^4.1.4"
+    "effect": "^4.2.0"
   },
   "peerDependenciesMeta": {
     "effect": { "optional": true }
   },
   "devDependencies": {
-    "effect": "^4.1.4",
+    "effect": "^4.2.0",
     "typescript": "^7.0.2"
   }
 }
